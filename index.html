@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Фрунзенский — Premium Scroller Bar | Demo</title>
+<link rel="stylesheet" href="demo.css">
+<script defer src="demo.js"></script>
+</head>
+<body>
+<header class="toolbar">
+  <div class="brand"><strong>ФРУНЗЕНСКИЙ</strong><span>Premium Scroller Bar</span></div>
+  <div class="switch" role="group" aria-label="Формат баннера">
+    <button id="desktop" class="active" aria-pressed="true" title="Desktop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="13" rx="1.5"/><path d="M12 16.5v4M7.5 20.5h9"/></svg><span>Desktop</span></button>
+    <button id="mobile" aria-pressed="false" title="Mobile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 5h2M11 19h2"/></svg><span>Mobile</span></button>
+  </div>
+  <div class="actions"><span id="size">800 × 120 px</span><button id="restart" title="Начать сначала" aria-label="Начать сначала"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11a9 9 0 1 1 2.6 7M3 4v7h7"/></svg></button></div>
+</header>
+<main id="workspace" class="workspace">
+  <div class="preview" id="preview">
+    <div class="phone-camera" aria-hidden="true"></div>
+    <div id="screen" class="screen">
+      <div id="scrollArea" class="scroll-area" tabindex="0" aria-label="Демонстрационная страница. Прокрутите для анимации баннера.">
+        <div class="site" id="site">
+          <div class="site-header"><span class="site-brand">Медиа<span>.</span></span><div class="site-menu"><i></i><i></i><i></i></div></div>
+          <div class="site-nav"><span>Главное</span><span>Новости</span><span>Город</span><span>Стиль жизни</span></div>
+          <div class="site-grid">
+            <article class="main-content">
+              <div class="category">ГЛАВНОЕ / СЕГОДНЯ</div>
+              <h1>Город и люди</h1>
+              <div class="line lead"></div><div class="line lead short"></div>
+              <div class="mock-photo hero"><svg viewBox="0 0 600 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="210" fill="#d7dedf"/><path d="M0 171L115 95 210 152 300 61 410 140 505 84 600 133V210H0Z" fill="#b8c8ca"/><path d="M0 196L150 148 260 189 380 143 600 190V210H0Z" fill="#9fb5b7"/><circle cx="485" cy="45" r="22" fill="#f0eee5"/></svg></div>
+              <div id="articles"></div>
+            </article>
+            <aside class="side-content"><div class="category">ВЫБОР РЕДАКЦИИ</div><div id="sideArticles"></div></aside>
+          </div>
+        </div>
+      </div>
+      <iframe id="bannerFrame" title="Фрунзенский — рекламный баннер" src="banner/index.html?format=desktop&driver=parent" scrolling="no"></iframe>
+    </div>
+  </div>
+  <div class="hint"><span class="hint-desktop">Прокручивайте страницу внутри демо</span><span class="hint-mobile">Прокручивайте экран телефона</span><span class="hint-dot">·</span><span>Баннер остается внизу экрана</span></div>
+</main>
+</body>
+</html>

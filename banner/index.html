@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="ad.size" content="width=800,height=120">
+  <title>Фрунзенский — Premium Scroller Bar</title>
+  <link rel="stylesheet" href="style.css">
+  <script async src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" id="gsap-cdn"></script>
+  <script defer src="banner.js"></script>
+</head>
+<body>
+  <div id="bar" aria-label="Реклама. Фрунзенский, Sminex">
+    <div id="stage">
+      <div id="photo" aria-hidden="true">
+        <img id="day" alt="" draggable="false">
+        <img id="night" alt="" draggable="false">
+        <canvas id="snow"></canvas>
+      </div>
+      <img id="logo" src="images/logo.svg" alt="Фрунзенский" draggable="false">
+      <img id="sminex" src="images/sminex-logo.svg" alt="Sminex" draggable="false">
+      <img id="disclaimer" src="images/disclamer.svg" alt="Реклама. Рекламодатель и застройщик ООО «СЗ Альфа». Проектная декларация на наш.дом.рф" draggable="false">
+      <div id="claim">
+        <img id="tx1" src="images/tx1.svg" alt="Клубный квартал в своем парке на набережной" draggable="false">
+        <img id="tx2" src="images/tx2.svg" alt="Старт продаж квартир и вилл" draggable="false">
+      </div>
+      <button id="cta" type="button" aria-label="Узнать подробнее" disabled><img id="buttonImage" alt="" draggable="false"><img id="buttonFilled" alt="" draggable="false" aria-hidden="true"></button>
+    </div>
+  </div>
+</body>
+</html>
